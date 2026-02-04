@@ -1,0 +1,23 @@
+"""Game constants and configuration."""
+
+# Grid
+GRID_WIDTH = 20   # cells
+GRID_HEIGHT = 15  # cells
+CELL_SIZE = 32
+
+# Derived
+SCREEN_WIDTH = GRID_WIDTH * CELL_SIZE
+SCREEN_HEIGHT = GRID_HEIGHT * CELL_SIZE
+
+# Colors (R, G, B)
+BACKGROUND = (15, 15, 25)
+GRID_LINE = (30, 30, 45)
+SNAKE_HEAD = (100, 220, 120)
+SNAKE_BODY = (60, 180, 100)
+FOOD = (255, 100, 100)
+SCORE_TEXT = (220, 220, 240)
+GAME_OVER_TEXT = (255, 100, 100)
+
+# Game
+FPS = 6
+INITIAL_SNAKE_LENGTH = 3
